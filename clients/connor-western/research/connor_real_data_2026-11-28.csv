@@ -1,0 +1,38 @@
+record_type,platform,handle_or_page,metric_or_post,value,url,observed,verification,source,notes
+profile,TikTok,@connorwestern,followers,20442,https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page statsV2 (SSR JSON),display rounded 20.4K
+profile,TikTok,@connorwestern,total likes,1819695,https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page statsV2,display 1.8M
+profile,TikTok,@connorwestern,videos,888,https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page statsV2,
+profile,TikTok,@connorwestern,following,4,https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page statsV2,
+profile,TikTok,@connorwestern,likes per video (derived),2049,https://www.tiktok.com/@connorwestern,2026-11-28,derived,1819695 / 888,lifetime average; not a view count
+profile,TikTok,@connorwestern,bio,"Land a remote sales role & close your first deal in less than 49 days w/ Cowboy Closers / DM ""CLOSER"" to become a remote closer.",https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page,
+profile,TikTok,@connorwestern,account created (unix 1585523658),2020-03-29,https://www.tiktok.com/@connorwestern,2026-11-28,verified,public profile page createTime,
+caption,TikTok,@connorwestern,caption seen in search snippet,"Extreme sports is the lifestyle, remote sales is the vehicle",https://www.tiktok.com/@connorwestern,2026-11-28,search-snippet,web search,no URL or counts attached
+caption,TikTok,@connorwestern,caption seen in search snippet,DM me 'CLOSER' on insta to join,https://www.tiktok.com/@connorwestern,2026-11-28,search-snippet,web search,TikTok routes DMs to Instagram
+caption,TikTok,@connorwestern,caption seen in search snippet,comment 'CLOSER' if you're sick & tired of being a simp,https://www.tiktok.com/@connorwestern,2026-11-28,search-snippet,web search,
+profile,Instagram,@connorwestern_,followers,~129.9K,https://www.instagram.com/connorwestern_/,prior session,third-party,infludata (via previous session research),IG returned HTTP 429 to this session; Eli reports ~130K
+profile,Instagram,@connorwestern_,engagement rate,0.67%,https://www.instagram.com/connorwestern_/,prior session,third-party,infludata,do not use client-facing
+profile,Instagram,@connorwestern_,net followers per month,~+265,https://www.instagram.com/connorwestern_/,prior session,third-party,infludata,
+profile,YouTube,@connorwestern_,subscribers,1.93K,https://www.youtube.com/@connorwestern_,prior session,verified-prior,YouTube channel page (previous session),page shell only this session
+profile,YouTube,@connorwestern_,videos,810,https://www.youtube.com/@connorwestern_,prior session,verified-prior,YouTube (previous session),
+profile,YouTube,@connorwestern_,lifetime views,485709,https://www.youtube.com/@connorwestern_,prior session,verified-prior,YouTube (previous session),
+profile,YouTube,@connorwestern_,median views last 30 long-form,264,https://www.youtube.com/@connorwestern_,prior session,verified-prior,YouTube (previous session),smallest channel; not representative of his reach
+profile,LinkedIn,/in/connor-western,followers,6101,https://www.linkedin.com/in/connor-western/,~2026-02 snapshot,search-snippet,search engine snapshot,headline 'The Wolf of South East Asia'
+claim,LinkedIn,/in/connor-western,views in 2025,210M+,https://www.linkedin.com/in/connor-western/,2026-11-28,self-reported,search snippet of his LinkedIn,'My content generated 210M+ views in 2025'; also 'first £50k month'
+claim,Third-party,Dan West case study,views before monetising,20M,https://connor-case-study.productise-yourself.com/,2026-11-28,vendor-marketing,fetched,'from 20M views and $0 to a $47k-month'
+claim,Third-party,Dan West case study,peak month revenue,$47K,https://connor-case-study.productise-yourself.com/,2026-11-28,vendor-marketing,fetched,Connor quote: 'my account blew up — but I was making $0'
+claim,Third-party,Dan West case study,clients closed after launch,12 in 72 hours,https://connor-case-study.productise-yourself.com/,2026-11-28,vendor-marketing,fetched,
+profile,X,@connorwestern_,followers,unverified,https://x.com/connorwestern_,2026-11-28,unverified,x.com returned 402/403,
+claim,X,@connorwestern_,text in search snippet,I've heard my shit is going viral on Twitter... I'm the sports & smoking guy.,https://x.com/connorwestern_,2026-11-28,search-snippet,web search,possibly Feb 2025; bio vs post unconfirmed
+offer,Circle,Cowboy Closers,price,"$4,700 one-time",https://discover.circle.so/products/cowboy-closers,2026-11-28,verified,fetched,checkout routes to Whop
+offer,Circle,Cowboy Closers,members,118,https://discover.circle.so/products/cowboy-closers,2026-11-28,verified,fetched,0 reviews
+offer,Whop,connorwestern-whop,joined,43,https://whop.com/connorwestern-whop/,2026-11-28,verified,fetched,0 posts on storefront
+offer,Whop,connorwestern-whop,ratings & reviews,0,https://whop.com/connorwestern-whop/reviews/,2026-11-28,verified,fetched,
+offer,Whop,The Remote Closer Path,price,unverified (snippet says £99/mo),https://whop.com/connorwestern-whop/cowboyclosers/,2026-11-28,unverified,JS-rendered,
+funnel,Web,connorwestern.com,pages in sitemap,"6 (/, /brand, /sales, /post-brand, /post-success, /sales-breakouts)",https://connorwestern.com/sitemap.xml,2026-11-28,verified,fetched,
+funnel,Web,connorwestern.com,email opt-ins across 6 pages,0,https://connorwestern.com/,2026-11-28,verified,fetched,all CTAs go to Calendly
+funnel,Web,connorwestern.com/post-success,testimonials shown,11,https://connorwestern.com/post-success,2026-11-28,verified,fetched,only visible after booking; none on /sales or homepage
+funnel,Web,thewstnway.com,newsletter,"Kit, one email per day; no subscriber count; not linked from connorwestern.com",https://thewstnway.com,2026-11-28,verified,fetched,
+gap,TikTok,@connorwestern,top-20 posts by views (Popular tab),NOT CAPTURED,https://www.tiktok.com/@connorwestern,2026-11-28,blocked,needs logged-in browser,automated grid read refused by session permissions
+gap,Instagram,@connorwestern_,top-20 Reels by views,NOT CAPTURED,https://www.instagram.com/connorwestern_/reels/,2026-11-28,blocked,HTTP 429 / login wall,
+gap,All,comments on top 5 videos,30-50 comments,NOT CAPTURED,,2026-11-28,blocked,needs logged-in browser,
+gap,All,90-day cadence and last-20 posts,typical performance,NOT CAPTURED,,2026-11-28,blocked,needs logged-in browser,
