@@ -1,7 +1,38 @@
-# Connor Western × Next Wave Viral: Final Plan (v2)
+# Connor Western × Next Wave Viral: Final Plan (v3)
 
 **Internal, for Eli.** Not client-facing yet.
-**Date:** November 28, 2026.
+**Date:** November 28, 2026. v3 corrects the v2 diagnosis with real cross-platform data. Raw data: `research/connor_real_data_2026-11-28.csv` (every number below is a row there).
+
+---
+
+## v3 correction: the reach is real, the leak is capture
+
+**What was wrong in v2.** v2 never saw Instagram or TikTok, so it diagnosed reach from YouTube, his smallest channel, and led the pitch with "nobody's walking in." That is wrong and would lose the room.
+
+**Corrected diagnosis (5 bullets, sourced to the CSV)**
+1. **Short-form reach is real.** TikTok: 20,442 followers, 1,819,695 likes, 888 videos, about 2,049 likes per video (verified live, 28 Nov). Instagram: about 129.9K followers (third-party, infludata). YouTube's 1.93K subscribers is his smallest channel, not his audience.
+2. **His views far outrun his paying base.** He claims 210M+ views in 2025 (self-reported, LinkedIn). His vendor's case study says "20M views and $0" before a $47K month (vendor marketing). Visible paying base: 118 Circle members at $4,700, 43 joined on Whop, 0 Whop reviews.
+3. **There's almost no capture.** His 6 site pages carry 0 email opt-ins. Every CTA is a 15-minute Calendly or "DM CLOSER". The daily Kit newsletter isn't linked from the site. The only verified price is $4,700, while his own pre-call page scripts "no funds" and "not liquid" objections.
+4. **His proof sits behind the booking.** 11 student testimonials appear only on /post-success, after someone books. /sales and the homepage show none.
+5. **Every comp has an entry rung; Connor has none.** Charlie Morgan has a free Skool group (86.7K members, verified). Jeremy Miner has a $27 book (search snippet). Iman Gadzhi runs a 13,107-member Whop clipping program (verified). Gordon uses application + call.
+
+**New core pitch line:** "You've already proven you can get the views. What you haven't built is the net under them. We put your best moments in front of more of the right people, and every clip points at something that catches them."
+
+**What this changes**
+- **Positioning:** NWV is no longer pitched as "reach for someone nobody watches." It's **amplification + capture**: tier-1 distribution of proven moments, each clip tracked to an opt-in, so reach becomes a list he owns.
+- **The guarantee looks small next to his claim.** 150K verified views in 14 days is tiny beside "210M+ in 2025". Lead the Archive Test with what's new to him: **per-clipper tracking to opt-ins, tier-1 weighting, tobacco-free re-cuts, and a capture readout** (opt-ins per 1K views by clipper). Keep the views floor as the safety net, not the headline.
+- **Launch gate adds capture:** before clips go live, a Kit opt-in (lead magnet: e.g. "The 49-day remote closer checklist", with no income claims) and a ManyChat CLOSER → opt-in branch, so non-bookers aren't lost. Testimonials move to /sales.
+- **Series slate:** "Scam or not?" and a new **"Student Wins"** series (the 11 post-booking testimonials, re-cut as front-of-funnel proof) move up. Close It Anyway stays the lead character series. The order of the rest waits on his real Popular-tab data (below).
+- **Offer and pricing:** unchanged. Nothing in the data argues against the structure; it argues for adding capture to the launch gate.
+
+**Still unverified (red team)**
+- **Per-post performance.** No top-20 TikTok, Reels, X or LinkedIn posts, no comments, no 90-day cadence. Instagram returned 429, X returned 402/403, and an automated read of TikTok's grid was refused by this session's permissions. **The "1M-view videos" and the "healthy smoker" breakout are not yet sourced.** Pull these from his Popular tab and IG Insights before the call, or screen-share them on the call.
+- **Distribution and audience mix.** 1.82M likes over 888 videos could be a few huge hits plus a long tail. Without per-post data we can't say whether winners are character, smoking or sales, or whether viewers are buyers or entertainment.
+- **Self-reported views conflict.** 20M (Dan West) vs 210M+ (LinkedIn); $47K/month vs £50K/month. Ask him which is right and for what period.
+- **Instagram's 129.9K is third-party.** Confirm it in his app.
+- **Revenue.** Don't multiply 118 × $4,700: payment plans, discounts and refunds are unknown. Ask for his real baseline.
+- **Whop prices and pixel status** are unverified (JavaScript-rendered pages, scripts stripped in fetch).
+- **Comps' TikTok and IG counts** are mostly third-party snippets. Only YouTube RSS medians (Gadzhi 474,804; Miner 6,545; Platten 706), Gadzhi's Whop (13,107) and Morgan's Skool (86.7K) were verified.
 
 **How this was built:** six rounds of agents.
 1. Research: offer teardown, content audit, fact-check of v1, paid ads.
@@ -16,7 +47,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 ## 0. Bottom line
 
-1. **Connor has a distribution problem and a reach-to-revenue problem, not a content problem.** He has 810 YouTube videos and 485,709 lifetime views. His last 30 long-form videos (about 19.5 hours) have a median of 264 views. In his own words: "my account blew up — but I was making $0."
+1. **(v3) Connor has a reach-to-revenue problem, not a reach problem.** His short-form reach is real: 1,819,695 TikTok likes, about 129.9K Instagram followers, and a self-reported 210M+ views in 2025. What's missing is capture: 0 opt-ins on his site and no entry offer under $4,700. In his own words: "my account blew up — but I was making $0." (YouTube, at 264 median views on long form, is his weakest channel, not his diagnosis.)
 2. **Eli sells the distribution layer.** That means moving the content he already makes to the markets that buy, and tracking it against his own baseline. We don't rewrite his brand. He sells brand advice to founders, so we amplify it.
 3. **First ask: about $4K.** That's a $2.5K Archive Test that starts in 72 hours on his existing footage, plus $1.5K of shoot direction while the videographer is in Bali. The full 90-day path is about $11–13K before ads.
 4. **We guarantee only what we control:** clips posted and verified views. Upside comes from a kicker on showed calls above his baseline, a referral fee from the paid partner, and a referral or white-label deal for his founder clients.
@@ -42,7 +73,9 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 ---
 
-## 2. Diagnosis (real data)
+## 2. Diagnosis (v2 data; see the v3 correction at the top)
+
+> v3 note: this section was built from YouTube only. Read it as "YouTube is his weakest channel", not as his overall reach.
 
 **YouTube @connorwestern_**
 - 1.93K subscribers, 810 videos, 485,709 lifetime views.
@@ -54,7 +87,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 - His winners are character beats with 3–6 word captions: boats, horses, gym, "unbothered main character", and the smoking gag ("just finishing my cig, the ship can wait").
 - Pure sales lessons flop at 178–730 views.
 
-**TikTok:** 20.5K followers, 1.8M likes, 888 videos.
+**TikTok (verified 28 Nov):** 20,442 followers, 1,819,695 likes, 888 videos. Bio: "Land a remote sales role & close your first deal in less than 49 days w/ Cowboy Closers / DM 'CLOSER' to become a remote closer."
 
 **Instagram:** about 129.9K followers, 0.67% engagement, about +265 a month. These are infludata figures; IG itself is behind a login wall. Every bio and CTA says "DM CLOSER", so the feed reads like a funnel.
 
@@ -63,13 +96,15 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 - Whop: "The Remote Closer Path" and "Get Hired". 43 joined, 0 reviews. Prices didn't render, so the £99/mo figure is unverified.
 - connorwestern.com/brand: a founder content and brand offer.
 
-**Proof:** none on any page. His best case study ("20M views and $0 to a $47K month", "12 clients in 72 hours") sits on Dan West's lead magnet, capturing emails for Dan.
+**Proof:** none on the cold pages. (v3: 11 testimonials exist on /post-success, visible only after booking.) His best case study ("20M views and $0 to a $47K month", "12 clients in 72 hours") sits on Dan West's lead magnet, capturing emails for Dan.
 
 **Likely revenue:** 3–8 sales a month at $4,700, or roughly $14–38K a month. This is the economics red team's estimate, unverified. **Get the real baseline first.**
 
 ---
 
 ## 3. Positioning: amplify, don't rewrite
+
+> v3: the positioning still holds. The pitch frame changes from "nobody's watching" to "amplify what already travels, and catch it."
 
 - **Connor Western, the Cowboy Closer.** A British closer who went bankrupt, burned out, rebuilt himself through sales, and lives it from Bali. Polarising by design; that's his own line.
 - **Pillars (his own, from The Western Way):**
@@ -135,6 +170,9 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 ## 5. Distribution program
 
 **Phase 0 (before the call): three spec clips**
+
+> v3: re-pick these from his real top TikToks and Reels once the Popular-tab pull is done. Cut tobacco-free versions of any smoking winner. The three below are the v2 picks from YouTube and stay as fallbacks.
+
 1. The 0% balance-transfer bankruptcy (Haycox podcast audio over his b-roll).
 2. "Rich people buy certainty" (an essay voice-over on Bali vlog b-roll).
 3. A "Ship can wait" character beat.
@@ -143,7 +181,8 @@ Show the moment board and ask "which one's most you?" His pick makes the brief h
 
 **Archive Test (weeks 1–2)**
 - It's a hook test, not a revenue test. It passes if one moment clears 20K views and the leading indicators move.
-- Launch gate, built by Eli's team: the ManyChat branch is live and proof page v1 is up.
+- Launch gate, built by Eli's team: the ManyChat branch is live and proof page v1 is up. **(v3) Also: a Kit opt-in with one lead magnet, CLOSER → opt-in for non-bookers, and the /post-success testimonials moved onto /sales.**
+- **(v3) Capture readout:** opt-ins and CLOSER DMs per 1K views, by clipper link. This is the headline of the day-15 report, not raw views.
 
 **Rules that keep clips safe under the 2025–26 originality rules:**
 1. Connor posts the canonical cut first. Clippers work from posted footage or unreleased b-roll, with their own hook and voice-over.
@@ -202,6 +241,10 @@ The original 70% character mix grows fans who never buy.
 ## 7. Franchises and the Bali shoot
 
 **Franchise slate**
+
+> v3: "Scam or not?" moves to #2 and a new **Student Wins** series is added (re-cuts of the 11 testimonials that today sit behind the booking). The order of the character series waits on his real Popular-tab data.
+
+0. **Student Wins (new).** The proof he already has, moved to the front of the funnel. Each ends "DM CLOSER". No income figures on screen without a results disclaimer.
 1. **Close It Anyway** (the lead series).
    - Objections handled on horseback, mid-sparring or wet from a dive.
    - Variants: "Deal or Dive" (close in 90 seconds or jump off the boat) and "Rate this close" stitches.
@@ -305,6 +348,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 | Moments over 20K views | 0 | 5 or more |
 | IG net followers per month | +265 (unverified) | +1–2K |
 | CLOSER DMs per week | Week-0 pull | +50% |
+| Kit opt-ins per week from social (v3) | ~0: no opt-in on site | Tracked by clipper link; target set after the day-15 capture readout |
 | Booked calls per week | Week-0 pull | +25%, with a visible dip in the holdout week |
 | Show / close rate | Week-0 pull | ≥60% / ≥15% |
 | YouTube long-form median | 264 | 500, with one hero episode at 5K+ |
@@ -325,7 +369,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 ## 10. The follow-up call
 
 1. **Opener:** recap his goals (the shoot, paid, the founder lane). "I'm not here to touch your content. I'm here to move it."
-2. **Insight:** "810 videos, 485K lifetime views, 19 hours of long form this year at a 264-view median. You've built a library and nobody's walking in."
+2. **Insight (v3):** "You've already proven you can get the views: 1.8 million likes on TikTok, 130K on Instagram, 210 million views by your own count. But your site has no way to catch anyone who isn't ready to book a 15-minute call today, and your best proof only shows up after they book. We put your moments in front of more of the right people, and every clip points at a net." Do not lead with YouTube numbers.
 3. **Demo:** screen-share the 3 spec clips and the moment board, and let him pick.
 4. **Offer:** the Archive Test (starts in 72 hours, pool at cost, fee credited to the Sprint) plus Shoot Direction while the videographer is there. Paid is a warm intro, with our clips as the partner's creative.
 5. **Risk reversal:** the clips-and-views guarantee, he owns all the data, a 24-hour veto, no contract beyond 14 days.
@@ -335,8 +379,8 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 
 | He says | Answer | Proof asset |
 |---|---|---|
-| "My content's bad?" | "No. Your 10K travel Short proves the hooks work. Nobody's carrying it past your page." | Spec clips |
-| "I did 210M views." | "Views aren't the product. We measure showed calls against your own baseline." | Baseline template |
+| "My content's bad?" | "No. Your content clearly travels. The gap is what happens after the view." | His own top posts, pulled from his Popular tab |
+| "I did 210M views. Why pay for 150K?" | "You don't need us for raw views. You need views from buyers in tier-1 markets, each one tracked to an opt-in, plus tobacco-free cuts the algorithms will push. The views floor is the safety net, not the product." | Per-clipper tracking sheet, capture readout template |
 | "I teach this." | "You teach content. We run a paid, vetted editor network. And you can resell it." | Ledger, white-label sheet |
 | "Smoking is my brand." | "Keep it on your page. TikTok won't recommend it and Meta won't run it, so clippers earn zero on it." | Policy links |
 | "I don't want to look like a clip-farm guru." | "Vetted editors, no CTA on lifestyle clips, no '49 days', no reposting clipper cuts, 24-hour veto." | Brief and kill list |
@@ -345,6 +389,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 | "You don't do paid." | "On purpose. Your ads partner gets our top 5 clips every Monday." | Sample Monday feed |
 
 **Don't say:**
+- "nobody's watching", "nobody's walking in", or any YouTube-only number as the headline (v3)
 - "flat", "stale", "time sink", or the 0.67% engagement figure
 - "kill Founder Chat", "retire the Wolf", or "your bio should…"
 - any view number above the base case
@@ -364,7 +409,12 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 2. What are the current Ascend portal prices? They may be below the Drive sheet.
 3. Can NWV staff an 8–15 person vetted editor squad at $1.00–1.25 per 1K plus a base fee? This replaces NWV's usual open network for this client.
 
-**For Connor**
+**For Connor (v3 additions first)**
+- Screen-share or export his TikTok Popular tab and IG Reels Insights: top 20 by views, plus the last 20 posts.
+- Which is right: 20M views (Dan West) or 210M+ (LinkedIn)? Over what period?
+- Kit list size and newsletter open rate.
+- Is a Meta or TikTok pixel installed on connorwestern.com?
+
 1. His real 90-day baseline: DMs, booked calls, shows, sales, cash.
 2. Which offer should the clips sell first, closers or founders?
 3. Current Whop prices.
