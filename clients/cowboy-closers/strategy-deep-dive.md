@@ -25,7 +25,7 @@
 | **Offer ladder** | £99/mo "Remote Closer Path" (Whop, 7-day trial), then a £1,000 mentorship, then a **$4,700** Cowboy Closers program (Circle) with the job board. |
 | **Funnel** | Short-form, then "comment/DM CLOSER", then a daily email (~2.2K subs), then Whop/Circle. **No public site, VSL, or application page.** cowboyclosers.com is a login wall. |
 | **Proof** | Member LinkedIns list "Cowboy Closers" as employer; one shows "$60K closed at 36%". **No press, no Trustpilot, no Reddit, no public placement numbers.** |
-| **Origin** | Likely **Bournemouth, UK** (influData ranking + "St Peter's Sixth Form" + £ pricing). Confirm. It unlocks UK press. |
+| **Origin** | **UK (confirmed by Eli).** Hometown likely Bournemouth (influData ranking + "St Peter's Sixth Form"). Confirm the town for local press. |
 
 ### Strengths to build on
 - **A real character.** Cowboy hat, Bali, a self-aware smoking bit. Every competitor is a suit, a Lambo, or a generic "closer."
@@ -34,7 +34,7 @@
 - **A consistent "CLOSER" keyword CTA**, easy to track across clips.
 
 ### Weaknesses and brand risks
-1. **"Cowboy" is UK slang for a dodgy operator.** He's a UK founder selling to UK buyers, so he has to own the irony or it works against him.
+1. **"Cowboy" is UK slang for a dodgy operator** ("cowboy builders"). Now confirmed as a UK founder selling largely to UK buyers, so this is a real issue: he has to own the irony or it works against him.
 2. **Two competing personas:** "Cowboy Closer" vs "Wolf of South East Asia". Wolf of Wall Street is a fraud reference. **Retire the Wolf.**
 3. **Messy pricing:** $ and £ mixed, plus a **$97 "Cowboy Closers Academy" on Whop under another name (Matthew Edland)**, which is a lookalike/brand-confusion risk.
 4. **Unsubstantiated claims** in his copy ("£5–10K/mo, <4 hrs/day, 60–80% close rate") in an FTC-hot category.
@@ -135,16 +135,22 @@ The videographer is arriving now. This is our foot in the door: **send Connor th
 **Story angles, ranked:**
 1. **"AI Can Write the Email. It Can't Close the Deal."** Why human closers are getting hired (strongest live business-press narrative in 2026). *Entrepreneur, Benzinga, IBTimes, Yahoo/MSN.*
 2. **"The Degree-Free Career: Training Young Men Into Remote Sales Pros"** (Gen Z men / no-degree jobs; Fortune has covered this repeatedly). Typical earnings only. *NY Post, USA Today, Maxim.*
-3. **"From Bankrupt Timeshare Seller to Training 100 Closers"**, founder profile. *Grit Daily, Digital Journal, LA Weekly, Bournemouth/UK regional press.*
+3. **"From Bankrupt Timeshare Seller to Training 100 Closers"**, founder profile. *Grit Daily, Digital Journal, Entrepreneur UK, UK regional/hometown press (e.g. Bournemouth Daily Echo if confirmed).*
 4. **"Sales Is the Skill Schools Don't Teach"**, byline op-ed (Salesloft/Mercuri skills-gap data). *Entrepreneur contributor.*
 5. **"Placement, Not Promises"**, the coach who publishes his numbers (only with audited data). The best defense against "it's a scam."
 6. **"How to Spot a Fake Remote Sales Job"**, consumer explainer. Builds trust; great as a satellite **local TV lifestyle segment**.
 
-**Podcast tour (earned beats paid with skeptics):** The Salesman Podcast (Will Barron, UK), Sales Gravy, The Sales Evangelist, 30 Minutes to President's Club, The Remote Closers Podcast, Coaching Inc (Tom Krol), EOFire, Young and Profiting, Order of Man, The Art of Charm. Reach goal: *Modern Wisdom*.
+**Podcast tour (earned beats paid with skeptics):** The Salesman Podcast (Will Barron, UK), Sales Gravy, The Sales Evangelist, 30 Minutes to President's Club, The Remote Closers Podcast, Coaching Inc (Tom Krol), EOFire, Young and Profiting, Order of Man, The Art of Charm. Reach goals: *Modern Wisdom*, *The Diary of a CEO*. Also consider UK shows like a return slot on *No Bollocks with Matt Haycox*.
 
 **Funnel use of press:** logo bar in the first 30s of a VSL (which we'd help him build), press strip on a real sales page, editorial reposts as retargeting ads, and setters sending an article + placement one-pager after first reply. Use "Featured in" only with a live link, never imply endorsement.
 
 ---
+
+### UK angle (now confirmed)
+- **Two-market story.** He's a Brit selling mostly to UK buyers, and our rate card is mostly US outlets. Use US press for "As Seen In" logos and authority, and UK press for his actual buyers. **Entrepreneur UK ($1,800)** is the bridge, and it's already in the Proof Pack.
+- **The UK angle is earned, not bought:** "Bournemouth lad, bankrupt at [age], now training 100 closers from Bali" suits UK regional papers and the lifestyle desks of national tabloids. Pitch it once the visa and placement numbers check out.
+- **Price in £** across the funnel. Right now it mixes $4,700 with £99 and £1,000, so pick one currency.
+- **UK compliance applies too, not just the FTC.** The ASA/CAP Code covers earnings claims and testimonials. The CMA's consumer law (DMCC Act 2024) has banned fake reviews and hidden testimonial incentives since April 2025. Same rule for both markets: no income claims, typical results only.
 
 ## 7. Packages & pricing (suggested)
 
@@ -190,7 +196,7 @@ Verified views and effective CPM · IG/TikTok **growth rate** vs. +265/mo baseli
 1. Shoot dates and how long the videographer is in Bali? Who edits?
 2. Real placement numbers: trained, placed, median time-to-role, base vs. commission, **which employers** (non-coaching ones are gold)?
 3. Current monthly applications / enrollments and conversion from "DM CLOSER"?
-4. Hometown (Bournemouth?) and **visa status** in Bali?
+4. Which UK town (Bournemouth?) and **visa status** in Bali?
 5. Is the $97 "Cowboy Closers Academy" on Whop his?
 6. Rights to use student call recordings and member wins?
 7. Budget range and decision timeline?
