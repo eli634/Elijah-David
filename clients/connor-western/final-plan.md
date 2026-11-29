@@ -1,55 +1,81 @@
-# Connor Western × Next Wave Viral: Final Plan (v3)
+# Connor Western × Next Wave Viral: Final Plan (v4)
 
 **Internal, for Eli.** Not client-facing yet.
-**Date:** November 28, 2026. v3 corrects the v2 diagnosis with real cross-platform data. Raw data: `research/connor_real_data_2026-11-28.csv` (every number below is a row there).
+**Date:** November 29, 2026. v4 corrects the v2 diagnosis with real cross-platform data. Raw data: `research/connor_real_data_2026-11-28.csv` (every number below is a row there).
 
 ---
 
-## v3 correction: the reach is real, the leak is capture
+## v4 correction: proven footage, decaying page, no net
 
-**What was wrong in v2.** v2 never saw Instagram or TikTok, so it diagnosed reach from YouTube, his smallest channel, and led the pitch with "nobody's walking in." That is wrong and would lose the room.
+**History.** v2 diagnosed from YouTube only ("nobody's watching"). v3 swung to "reach is fine, capture is the leak", based on profile totals. v4 is built on the full Instagram Reels-tab pull. Every Reel on the grid (about 1,355) was captured logged-in from Eli's Chrome on 28 Nov. Data: `research/ig_reels_2026-11-28.csv` (top 40 plus 15 opened Reels), and the monthly rows in `research/connor_real_data_2026-11-28.csv`.
 
-**Corrected diagnosis (5 bullets, sourced to the CSV)**
-1. **Short-form reach is real.** TikTok: 20,442 followers, 1,819,695 likes, 888 videos, about 2,049 likes per video (verified live, 28 Nov). Instagram: **124K followers, 494 posts, verified badge** (Eli's logged-in screenshot, 29 Nov; the third-party 129.9K was high). YouTube's 1.93K subscribers is his smallest channel, not his audience.
-2. **His views far outrun his paying base.** He claims 210M+ views in 2025 (self-reported, LinkedIn). His vendor's case study says "20M views and $0" before a $47K month (vendor marketing). Visible paying base: 118 Circle members at $4,700, 43 joined on Whop, 0 Whop reviews.
-3. **There's almost no capture, and Instagram's one link points at his weakest channel.** His Instagram bio link is youtube.connorwestern.com, so his biggest audience (124K) is sent to YouTube (1.93K subscribers) instead of an opt-in or /sales. His 6 site pages carry 0 email opt-ins. Every CTA is a 15-minute Calendly or "DM CLOSER". The daily Kit newsletter isn't linked from the site. The only verified price is $4,700, while his own pre-call page scripts "no funds" and "not liquid" objections.
-4. **His proof is hidden on the web and buried in Instagram highlights.** On the web, 11 student testimonials appear only on /post-success, after someone books; /sales and the homepage show none. On Instagram it lives in two "Student Wins" story highlights, but none of his 3 pinned posts is proof. The pins are: "who the fuck is: Connor Western?", "what the fuck is: Remote Sales?" and "what i'm building: The Next Chapter".
-5. **Every comp has an entry rung; Connor has none.** Charlie Morgan has a free Skool group (86.7K members, verified). Jeremy Miner has a $27 book (search snippet). Iman Gadzhi runs a 13,107-member Whop clipping program (verified). Gordon uses application + call.
+**Corrected diagnosis (5 bullets, sourced to the CSVs)**
+1. **His footage has a proven ceiling.** 41 Reels have 1M+ views, 66 have 500K+ and 221 have 100K+. The two biggest are 38.4M and 34.2M (Jan 2025). The grid sums to about 237M views in 2025, which corroborates his self-reported "210M+ in 2025" on Instagram alone.
+2. **His own page's reach has collapsed while volume rose.** The monthly median fell from 378K (Feb 2025) to 6.4K–6.6K (Oct–Nov 2026), which is −98%. Against the H2-2025 average (47.5K) it's −85%. He posted 114 Reels in the last 90 days: one reached 2.2M (Aug 31), the next best is 206K, and the typical Reel gets 4K–8K. Nothing posted since Sep 1 has passed 206K. More posts haven't bought more reach.
+3. **Two formats win, and only one of them sells.**
+   - **Reach engine: smoking + training, plus vice humour.** This covers the top 2 (72.6M combined, about 31% of 2025 views) and 4 of the 8 opened Reels over 4M. Tobacco is on screen in 38.4M, 34.2M, 5.8M and 4.7M.
+   - **Sales engine: the CTA story Reel.** Lifestyle flex footage, a first-person "broke → learned to sell → freedom" caption, then "DM me CLOSER". It hit 9.0M, 3.9M and 2.2M with no tobacco.
+   - **Shares travel.** Shares match or beat likes on several top Reels: 8.2M (57K likes / 168K shares), 5.8M (149K / 152K), 3.9M (100K / 128K). That's what clip pages need.
+4. **The net is missing.**
+   - His Instagram bio link sends 124K followers to youtube.connorwestern.com (1.93K subscribers).
+   - His site has 0 email opt-ins across 6 pages.
+   - Proof sits only in story highlights and on the post-booking page.
+   - The brand account @cowboyclosers__ has 363 followers.
+   - Every sale runs through "DM CLOSER" on his face account. The B2B side ("DM COACH", "hire closers for free") gets no distribution.
+5. **Low-effort Reels are what he posts most now, and they don't work.** "Shampoo is a scam" got 123K views but 666 likes. "Boxer shorts" got 51.5K and 1.1K likes. His latest Reels get about 160–170 likes on 7.7K–10.4K views.
 
-**New core pitch line:** "You've already proven you can get the views. What you haven't built is the net under them. We put your best moments in front of more of the right people, and every clip points at something that catches them."
+**New core pitch line:** "Your footage has proven it can do 38 million. Your own page now gives it 6 thousand. We put your proven moments on more surfaces, and every one of them points at a net."
 
-**What this changes**
-- **Positioning:** NWV is no longer pitched as "reach for someone nobody watches." It's **amplification + capture**: tier-1 distribution of proven moments, each clip tracked to an opt-in, so reach becomes a list he owns.
-- **The guarantee looks small next to his claim.** 150K verified views in 14 days is tiny beside "210M+ in 2025". Lead the Archive Test with what's new to him: **per-clipper tracking to opt-ins, tier-1 weighting, tobacco-free re-cuts, and a capture readout** (opt-ins per 1K views by clipper). Keep the views floor as the safety net, not the headline.
-- **Quick win to offer free on the call:** change the Instagram bio link from youtube.connorwestern.com to an opt-in or /sales link with UTMs, and pin one Student Win. Zero cost, and it shows we read his account.
-- **Launch gate adds capture:** before clips go live, a Kit opt-in (lead magnet: e.g. "The 49-day remote closer checklist", with no income claims) and a ManyChat CLOSER → opt-in branch, so non-bookers aren't lost. Testimonials move to /sales.
-- **Series slate:** "Scam or not?" and a new **"Student Wins"** series (the 11 post-booking testimonials, re-cut as front-of-funnel proof) move up. Close It Anyway stays the lead character series. The order of the rest waits on his real Popular-tab data (below).
-- **Offer and pricing:** unchanged. Nothing in the data argues against the structure; it argues for adding capture to the launch gate.
+**What this changes vs v3**
+- **The reach story is back, but sharper.** It's not "nobody's watching"; it's "the ceiling is proven and the floor collapsed." The library is the asset: **221 Reels over 100K to re-cut before any new filming.**
+- **The Archive Test source list is now real.** Re-cut from the top 40 (URLs in the CSV), led by the three CTA story Reels (9.0M, 3.9M, 2.2M) and the routine and lifestyle winners (8.2M, 7.2M).
+- **The smoking rule is corrected.** v2 said "Meta won't run it, clippers earn zero". That's wrong for organic Instagram, where his smoking Reels did 38M. The correct rule:
+  - **TikTok** restricts tobacco in For You, so tobacco-free cuts only.
+  - **Paid ads:** never.
+  - **IG clip pages:** may test the smoking originals in a **separate, labelled lane**, measured on its own.
+  - **Default** cut is tobacco-free, using the training, travel and flex footage from the same shoots.
+- **Two keywords, two lanes:** CLOSER (B2C) and COACH (B2B, closer placement for business owners). Track each network with its own keyword or link.
+- **The guarantee is now in proportion.** 150K verified views in 14 days compares with roughly 4K–8K per Reel on his own page today. Keep it, and headline the capture readout alongside it.
+- **Quick wins to hand him free on the call:**
+  - Point the bio link at an opt-in or /sales with UTMs.
+  - Pin one Student Win and one CTA story Reel.
+  - Cut volume, since 3 a day isn't buying reach.
+  - Bring back the story-CTA format.
+- **Offer and pricing:** unchanged.
 
-**Still unverified (red team)**
-- **Per-post performance.** No top-20 TikTok, Reels, X or LinkedIn posts, no comments, no 90-day cadence. Instagram returned 429, X returned 402/403, and an automated read of TikTok's grid was refused by this session's permissions. **The "1M-view videos" and the "healthy smoker" breakout are not yet sourced.** Pull these from his Popular tab and IG Insights before the call, or screen-share them on the call.
-- **Distribution and audience mix.** 1.82M likes over 888 videos could be a few huge hits plus a long tail. Without per-post data we can't say whether winners are character, smoking or sales, or whether viewers are buyers or entertainment.
-- **Self-reported views conflict.** 20M (Dan West) vs 210M+ (LinkedIn); $47K/month vs £50K/month. Ask him which is right and for what period.
-- **Instagram per-Reel views:** still needed from the Reels tab. The header (124K, 494 posts) is confirmed.
-- **Pinned intro post #1 shows him with a cigarette.** It's fine on his own page, but it's his "who is Connor" explainer, so it can't be used as a clip or ad base. Re-cut it tobacco-free.
-- **Revenue.** Don't multiply 118 × $4,700: payment plans, discounts and refunds are unknown. Ask for his real baseline.
-- **Whop prices and pixel status** are unverified (JavaScript-rendered pages, scripts stripped in fetch).
-- **Comps' TikTok and IG counts** are mostly third-party snippets. Only YouTube RSS medians (Gadzhi 474,804; Miner 6,545; Platten 706), Gadzhi's Whop (13,107) and Morgan's Skool (86.7K) were verified.
+**Robustness of the Instagram pull (red team)**
+- **Solid:**
+  - It's a full-grid capture, logged in.
+  - Every month's count × average matches its total within 5%, and the months add up to 275.7M.
+  - Dates are decoded from shortcodes, with spot-checks against the on-page dates.
+- **Weak:**
+  1. View counts are IG's rounded grid values, so totals are approximate.
+  2. Only 15 Reels were opened for likes, comments, shares and captions. "Smoking drives most 4M+ Reels" is really 4 of the 8 opened (the handoff said "most").
+  3. **There's no Reel-by-Reel list of the last 30.** Only the monthly medians and a handful of opened Reels.
+  4. About 1,355 Reels on the tab vs 494 posts in the header: probably trial Reels, unconfirmed.
+  5. Audience demographics ("men 18–35, UK/EU/AU/US") are read from comments, not Insights. The age of 32 is unconfirmed.
+  6. Comments are qualitative. The only count is 22K likes on "unemployed with a mysterious income".
+- **Not proven:** the cause of the decline. Candidates are posting volume (55–103 a month), a mix shift to low-effort and CTA-heavy posts, tobacco limits on recommendations, and normal novelty decay. No test separates them.
+- **Still missing:**
+  - TikTok post-level data (Popular / Latest)
+  - X and LinkedIn posts
+  - Instagram Insights (reach split between followers and non-followers, countries)
+  - the comps on the same last-30 basis
+  - his revenue baseline
+  - music rights on the licensed-audio winners (Lola Young, Bob Marley and others), which repost cuts must replace with original or licensed audio
+  - whether raw files exist
 
-**How this was built:** six rounds of agents.
-1. Research: offer teardown, content audit, fact-check of v1, paid ads.
-2. Three strategists: distribution, social, flywheel.
-3. Three red teams: economics, distribution, the buyer and a rival agency.
-4. Final team: offer architect and integrator.
-5. My own reconciliation and maths check.
-
-Supporting files are in `research/`. v1 is kept in `archive/` for reference.
-
----
+**To make the pull stronger (next Chrome pass)**
+1. Open the last 30 Reels one by one: views, likes, comments, shares, length, hook text, setting, tobacco, CTA.
+2. Open the remaining 30 of the top 40: the same fields, plus a tobacco flag.
+3. Export 50 comments from the top 5 Reels, tagged buyer, scam pushback or fan.
+4. TikTok Popular and Latest: the same fields.
+5. Comps: last-30 Reel views for Gordon, Miner, Gadzhi, Morgan and Platten.
+6. Ask Connor for Instagram Insights screenshots: 90-day reach, followers vs non-followers, top countries.
 
 ## 0. Bottom line
 
-1. **(v3) Connor has a reach-to-revenue problem, not a reach problem.** His short-form reach is real: 1,819,695 TikTok likes, 124K Instagram followers, and a self-reported 210M+ views in 2025. What's missing is capture: 0 opt-ins on his site and no entry offer under $4,700. In his own words: "my account blew up — but I was making $0." (YouTube, at 264 median views on long form, is his weakest channel, not his diagnosis.)
+1. **(v4) Proven ceiling, collapsed floor, no net.** 41 Instagram Reels over 1M (top 38.4M), about 237M views in 2025, but his own monthly median is now 6.4–6.6K, down from 378K at peak. The bio link points at YouTube and there's no opt-in. In his own words: "my account blew up — but I was making $0."
 2. **Eli sells the distribution layer.** That means moving the content he already makes to the markets that buy, and tracking it against his own baseline. We don't rewrite his brand. He sells brand advice to founders, so we amplify it.
 3. **First ask: about $4K.** That's a $2.5K Archive Test that starts in 72 hours on his existing footage, plus $1.5K of shoot direction while the videographer is in Bali. The full 90-day path is about $11–13K before ads.
 4. **We guarantee only what we control:** clips posted and verified views. Upside comes from a kicker on showed calls above his baseline, a referral fee from the paid partner, and a referral or white-label deal for his founder clients.
@@ -106,7 +132,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 ## 3. Positioning: amplify, don't rewrite
 
-> v3: the positioning still holds. The pitch frame changes from "nobody's watching" to "amplify what already travels, and catch it."
+> v4: the positioning still holds. The pitch frame is "proven ceiling, collapsed floor: more surfaces, and a net."
 
 - **Connor Western, the Cowboy Closer.** A British closer who went bankrupt, burned out, rebuilt himself through sales, and lives it from Bali. Polarising by design; that's his own line.
 - **Pillars (his own, from The Western Way):**
@@ -173,7 +199,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 **Phase 0 (before the call): three spec clips**
 
-> v3: re-pick these from his real top TikToks and Reels once the Popular-tab pull is done. Cut tobacco-free versions of any smoking winner. The three below are the v2 picks from YouTube and stay as fallbacks.
+> v4: pick from the top 40 in `research/ig_reels_2026-11-28.csv`. First choices: tobacco-free re-cuts of the CTA story Reels DNkrQ81hTHD (9.0M), DcNkuzcsuAb (3.9M) and DcsgGd4Pp6v (2.2M). Cut tobacco-free versions of any smoking winner. The three below are the v2 picks from YouTube and stay as fallbacks.
 
 1. The 0% balance-transfer bankruptcy (Haycox podcast audio over his b-roll).
 2. "Rich people buy certainty" (an essay voice-over on Bali vlog b-roll).
@@ -244,7 +270,12 @@ The original 70% character mix grows fans who never buy.
 
 **Franchise slate**
 
-> v3: "Scam or not?" moves to #2 and a new **Student Wins** series is added (re-cuts of the 11 testimonials that today sit behind the booking). The order of the character series waits on his real Popular-tab data.
+> v4 (from the Reels pull): the slate now leads with the formats his data proves.
+> - **A. The Story Reel (new lead series).** Flex or lifestyle footage, a first-person caption "stuck → learned to sell → freedom", then "DM me CLOSER". Proven at 9.0M, 3.9M and 2.2M. This is the format that sells.
+> - **B. Hybrid Life (reach lane).** Training, adventure and routine. Proven at 38.4M and 34.2M (smoking versions) and 8.2M ("Remote closer morning routine"). Clips default to tobacco-free; an IG-only smoking test lane is measured separately.
+> - **C. Vice humour without tobacco.** "Vacation darts don't count" did 5.8M with 152K shares. Swap the vice (builder's tea, sausage roll) to keep the joke shareable everywhere.
+> - **Retire:** low-effort one-liners ("Shampoo is a scam": 123K views, 666 likes).
+> - Student Wins, Scam or not? and Close It Anyway follow as proof and character series.
 
 0. **Student Wins (new).** The proof he already has, moved to the front of the funnel. Each ends "DM CLOSER". No income figures on screen without a results disclaimer.
 1. **Close It Anyway** (the lead series).
@@ -371,7 +402,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 ## 10. The follow-up call
 
 1. **Opener:** recap his goals (the shoot, paid, the founder lane). "I'm not here to touch your content. I'm here to move it."
-2. **Insight (v3):** "You've already proven you can get the views: 1.8 million likes on TikTok, 124K on Instagram, 210 million views by your own count. But your site has no way to catch anyone who isn't ready to book a 15-minute call today, and your best proof only shows up after they book. We put your moments in front of more of the right people, and every clip points at a net." Do not lead with YouTube numbers.
+2. **Insight (v4):** "Your footage has done 38 million. 41 Reels over a million. Your own page now gives a new Reel about 6 thousand, and your link sends 124K people to YouTube. The ceiling is proven; the floor collapsed. We put your proven moments on more surfaces, and every one points at a net."
 3. **Demo:** screen-share the 3 spec clips and the moment board, and let him pick.
 4. **Offer:** the Archive Test (starts in 72 hours, pool at cost, fee credited to the Sprint) plus Shoot Direction while the videographer is there. Paid is a warm intro, with our clips as the partner's creative.
 5. **Risk reversal:** the clips-and-views guarantee, he owns all the data, a 24-hour veto, no contract beyond 14 days.
@@ -384,7 +415,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 | "My content's bad?" | "No. Your content clearly travels. The gap is what happens after the view." | His own top posts, pulled from his Popular tab |
 | "I did 210M views. Why pay for 150K?" | "You don't need us for raw views. You need views from buyers in tier-1 markets, each one tracked to an opt-in, plus tobacco-free cuts the algorithms will push. The views floor is the safety net, not the product." | Per-clipper tracking sheet, capture readout template |
 | "I teach this." | "You teach content. We run a paid, vetted editor network. And you can resell it." | Ledger, white-label sheet |
-| "Smoking is my brand." | "Keep it on your page. TikTok won't recommend it and Meta won't run it, so clippers earn zero on it." | Policy links |
+| "Smoking is my brand." | "It's your reach engine: your top two did 72M. Keep it on your page. Clip pages get a tobacco-free default, plus a separate IG-only smoking lane we measure on its own. TikTok and paid ads stay tobacco-free." | Policy links, lane split |
 | "I don't want to look like a clip-farm guru." | "Vetted editors, no CTA on lifestyle clips, no '49 days', no reposting clipper cuts, 24-hour veto." | Brief and kill list |
 | "Prove it makes money." | "Nobody honest promises sales from strangers in 14 days. We guarantee clips and views, and earn more only above your baseline." | Wolf/Branca ledgers, kicker formula |
 | "Whop's cheaper." | "Run it at cost if you like. Their views are mostly non-Tier-1. Compare 60 clips for $2.5K to two editors at $3K a month." | Cost side-by-side |
