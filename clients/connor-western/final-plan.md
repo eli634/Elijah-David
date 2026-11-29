@@ -10,10 +10,10 @@
 **What was wrong in v2.** v2 never saw Instagram or TikTok, so it diagnosed reach from YouTube, his smallest channel, and led the pitch with "nobody's walking in." That is wrong and would lose the room.
 
 **Corrected diagnosis (5 bullets, sourced to the CSV)**
-1. **Short-form reach is real.** TikTok: 20,442 followers, 1,819,695 likes, 888 videos, about 2,049 likes per video (verified live, 28 Nov). Instagram: about 129.9K followers (third-party, infludata). YouTube's 1.93K subscribers is his smallest channel, not his audience.
+1. **Short-form reach is real.** TikTok: 20,442 followers, 1,819,695 likes, 888 videos, about 2,049 likes per video (verified live, 28 Nov). Instagram: **124K followers, 494 posts, verified badge** (Eli's logged-in screenshot, 29 Nov; the third-party 129.9K was high). YouTube's 1.93K subscribers is his smallest channel, not his audience.
 2. **His views far outrun his paying base.** He claims 210M+ views in 2025 (self-reported, LinkedIn). His vendor's case study says "20M views and $0" before a $47K month (vendor marketing). Visible paying base: 118 Circle members at $4,700, 43 joined on Whop, 0 Whop reviews.
-3. **There's almost no capture.** His 6 site pages carry 0 email opt-ins. Every CTA is a 15-minute Calendly or "DM CLOSER". The daily Kit newsletter isn't linked from the site. The only verified price is $4,700, while his own pre-call page scripts "no funds" and "not liquid" objections.
-4. **His proof sits behind the booking.** 11 student testimonials appear only on /post-success, after someone books. /sales and the homepage show none.
+3. **There's almost no capture, and Instagram's one link points at his weakest channel.** His Instagram bio link is youtube.connorwestern.com, so his biggest audience (124K) is sent to YouTube (1.93K subscribers) instead of an opt-in or /sales. His 6 site pages carry 0 email opt-ins. Every CTA is a 15-minute Calendly or "DM CLOSER". The daily Kit newsletter isn't linked from the site. The only verified price is $4,700, while his own pre-call page scripts "no funds" and "not liquid" objections.
+4. **His proof is hidden on the web and buried in Instagram highlights.** On the web, 11 student testimonials appear only on /post-success, after someone books; /sales and the homepage show none. On Instagram it lives in two "Student Wins" story highlights, but none of his 3 pinned posts is proof. The pins are: "who the fuck is: Connor Western?", "what the fuck is: Remote Sales?" and "what i'm building: The Next Chapter".
 5. **Every comp has an entry rung; Connor has none.** Charlie Morgan has a free Skool group (86.7K members, verified). Jeremy Miner has a $27 book (search snippet). Iman Gadzhi runs a 13,107-member Whop clipping program (verified). Gordon uses application + call.
 
 **New core pitch line:** "You've already proven you can get the views. What you haven't built is the net under them. We put your best moments in front of more of the right people, and every clip points at something that catches them."
@@ -21,6 +21,7 @@
 **What this changes**
 - **Positioning:** NWV is no longer pitched as "reach for someone nobody watches." It's **amplification + capture**: tier-1 distribution of proven moments, each clip tracked to an opt-in, so reach becomes a list he owns.
 - **The guarantee looks small next to his claim.** 150K verified views in 14 days is tiny beside "210M+ in 2025". Lead the Archive Test with what's new to him: **per-clipper tracking to opt-ins, tier-1 weighting, tobacco-free re-cuts, and a capture readout** (opt-ins per 1K views by clipper). Keep the views floor as the safety net, not the headline.
+- **Quick win to offer free on the call:** change the Instagram bio link from youtube.connorwestern.com to an opt-in or /sales link with UTMs, and pin one Student Win. Zero cost, and it shows we read his account.
 - **Launch gate adds capture:** before clips go live, a Kit opt-in (lead magnet: e.g. "The 49-day remote closer checklist", with no income claims) and a ManyChat CLOSER → opt-in branch, so non-bookers aren't lost. Testimonials move to /sales.
 - **Series slate:** "Scam or not?" and a new **"Student Wins"** series (the 11 post-booking testimonials, re-cut as front-of-funnel proof) move up. Close It Anyway stays the lead character series. The order of the rest waits on his real Popular-tab data (below).
 - **Offer and pricing:** unchanged. Nothing in the data argues against the structure; it argues for adding capture to the launch gate.
@@ -29,7 +30,8 @@
 - **Per-post performance.** No top-20 TikTok, Reels, X or LinkedIn posts, no comments, no 90-day cadence. Instagram returned 429, X returned 402/403, and an automated read of TikTok's grid was refused by this session's permissions. **The "1M-view videos" and the "healthy smoker" breakout are not yet sourced.** Pull these from his Popular tab and IG Insights before the call, or screen-share them on the call.
 - **Distribution and audience mix.** 1.82M likes over 888 videos could be a few huge hits plus a long tail. Without per-post data we can't say whether winners are character, smoking or sales, or whether viewers are buyers or entertainment.
 - **Self-reported views conflict.** 20M (Dan West) vs 210M+ (LinkedIn); $47K/month vs £50K/month. Ask him which is right and for what period.
-- **Instagram's 129.9K is third-party.** Confirm it in his app.
+- **Instagram per-Reel views:** still needed from the Reels tab. The header (124K, 494 posts) is confirmed.
+- **Pinned intro post #1 shows him with a cigarette.** It's fine on his own page, but it's his "who is Connor" explainer, so it can't be used as a clip or ad base. Re-cut it tobacco-free.
 - **Revenue.** Don't multiply 118 × $4,700: payment plans, discounts and refunds are unknown. Ask for his real baseline.
 - **Whop prices and pixel status** are unverified (JavaScript-rendered pages, scripts stripped in fetch).
 - **Comps' TikTok and IG counts** are mostly third-party snippets. Only YouTube RSS medians (Gadzhi 474,804; Miner 6,545; Platten 706), Gadzhi's Whop (13,107) and Morgan's Skool (86.7K) were verified.
@@ -47,7 +49,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 ## 0. Bottom line
 
-1. **(v3) Connor has a reach-to-revenue problem, not a reach problem.** His short-form reach is real: 1,819,695 TikTok likes, about 129.9K Instagram followers, and a self-reported 210M+ views in 2025. What's missing is capture: 0 opt-ins on his site and no entry offer under $4,700. In his own words: "my account blew up — but I was making $0." (YouTube, at 264 median views on long form, is his weakest channel, not his diagnosis.)
+1. **(v3) Connor has a reach-to-revenue problem, not a reach problem.** His short-form reach is real: 1,819,695 TikTok likes, 124K Instagram followers, and a self-reported 210M+ views in 2025. What's missing is capture: 0 opt-ins on his site and no entry offer under $4,700. In his own words: "my account blew up — but I was making $0." (YouTube, at 264 median views on long form, is his weakest channel, not his diagnosis.)
 2. **Eli sells the distribution layer.** That means moving the content he already makes to the markets that buy, and tracking it against his own baseline. We don't rewrite his brand. He sells brand advice to founders, so we amplify it.
 3. **First ask: about $4K.** That's a $2.5K Archive Test that starts in 72 hours on his existing footage, plus $1.5K of shoot direction while the videographer is in Bali. The full 90-day path is about $11–13K before ads.
 4. **We guarantee only what we control:** clips posted and verified views. Upside comes from a kicker on showed calls above his baseline, a referral fee from the paid partner, and a referral or white-label deal for his founder clients.
@@ -89,7 +91,7 @@ Supporting files are in `research/`. v1 is kept in `archive/` for reference.
 
 **TikTok (verified 28 Nov):** 20,442 followers, 1,819,695 likes, 888 videos. Bio: "Land a remote sales role & close your first deal in less than 49 days w/ Cowboy Closers / DM 'CLOSER' to become a remote closer."
 
-**Instagram:** about 129.9K followers, 0.67% engagement, about +265 a month. These are infludata figures; IG itself is behind a login wall. Every bio and CTA says "DM CLOSER", so the feed reads like a funnel.
+**Instagram:** 124K followers, 494 posts (verified 29 Nov; v2's infludata 129.9K was high). The 0.67% engagement and +265/month figures are still infludata only. Bio link: youtube.connorwestern.com. Every bio and CTA says "DM CLOSER", so the feed reads like a funnel.
 
 **Offers**
 - Circle: $4,700 one-time, 118 members.
@@ -369,7 +371,7 @@ Raise it on the call. Formalise it in weeks 6–8, using his Pilot as the case s
 ## 10. The follow-up call
 
 1. **Opener:** recap his goals (the shoot, paid, the founder lane). "I'm not here to touch your content. I'm here to move it."
-2. **Insight (v3):** "You've already proven you can get the views: 1.8 million likes on TikTok, 130K on Instagram, 210 million views by your own count. But your site has no way to catch anyone who isn't ready to book a 15-minute call today, and your best proof only shows up after they book. We put your moments in front of more of the right people, and every clip points at a net." Do not lead with YouTube numbers.
+2. **Insight (v3):** "You've already proven you can get the views: 1.8 million likes on TikTok, 124K on Instagram, 210 million views by your own count. But your site has no way to catch anyone who isn't ready to book a 15-minute call today, and your best proof only shows up after they book. We put your moments in front of more of the right people, and every clip points at a net." Do not lead with YouTube numbers.
 3. **Demo:** screen-share the 3 spec clips and the moment board, and let him pick.
 4. **Offer:** the Archive Test (starts in 72 hours, pool at cost, fee credited to the Sprint) plus Shoot Direction while the videographer is there. Paid is a warm intro, with our clips as the partner's creative.
 5. **Risk reversal:** the clips-and-views guarantee, he owns all the data, a 24-hour veto, no contract beyond 14 days.
